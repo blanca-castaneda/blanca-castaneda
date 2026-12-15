@@ -24,7 +24,7 @@ Busco prácticas o un puesto junior como Data Analyst.
 
 ## 📂 Proyectos destacados
 
-- [nombre-del-proyecto](https://github.com/blanca-castaneda/nombre-del-repo): una línea sobre el problema y el resultado.
+<!-- - [nombre-del-proyecto](https://github.com/blanca-castaneda/nombre-del-repo): una línea sobre el problema y el resultado. -->
 
 ## 📫 Contacto
 
