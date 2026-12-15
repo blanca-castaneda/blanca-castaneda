@@ -1,16 +1,31 @@
-## Hi there 👋
+# Blanca Castañeda
 
-<!--
-**blanca-castaneda/blanca-castaneda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Analyst | Graduada en Estadística Aplicada (UCM)**
 
-Here are some ideas to get you started:
+📍 Madrid, España
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Graduada en Estadística Aplicada por la Universidad Complutense de Madrid y cursando el Máster en Data Analytics en PontIA. 
+
+Durante un año trabajé en el Instituto de Crédito Oficial (ICO), donde analicé datos y preparé informes para la dirección. 
+
+Busco prácticas o un puesto junior como Data Analyst.
+
+## 🛠️ Herramientas
+
+- **Análisis y programación:** Python (pandas, numpy, scikit-learn), R (ggplot2), SQL
+- **Estadística:** Stata, SAS, SPSS
+- **Visualización:** Power BI, Tableau
+- **Desarrollo:** Git, GitHub, Visual Studio Code
+
+## 🌱 Ahora mismo
+
+- Cursando el Máster en Data Analytics (2026-2027)
+- Construyendo mi portfolio de proyectos
+
+## 📂 Proyectos destacados
+
+- [nombre-del-proyecto](https://github.com/blanca-castaneda/nombre-del-repo): una línea sobre el problema y el resultado.
+
+## 📫 Contacto
+
+- [LinkedIn](https://www.linkedin.com/in/blancacastanedaaguilera)
